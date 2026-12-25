@@ -33,14 +33,14 @@ Sub StandardizeFontsAllSlides()
             ElseIf shp.HasTextFrame Then
                 If shp.TextFrame.HasText Then
                     If isTitleShape Then
-                        ApplyFontToTextRange shp.TextFrame.TextRange, "Arial", 44
+                        ApplyFontToTextRange shp.TextFrame.TextRange, "Arial", 40
                     Else
-                        ApplyFontToTextRange shp.TextFrame.TextRange, "Arial", 28
+                        ApplyFontToTextRange shp.TextFrame.TextRange, "Arial", 24
                     End If
                     updatedCount = updatedCount + 1
                 End If
             ElseIf shp.Type = msoGroup Then
-                FormatGroupShape shp, "Arial", 28, 20
+                FormatGroupShape shp, "Arial", 24, 20
                 updatedCount = updatedCount + 1
             End If
         Next shp
